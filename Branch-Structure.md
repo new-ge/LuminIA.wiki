@@ -16,8 +16,7 @@ To open a branch, follow these steps:
 - In the **Details** window, select **"Create branch"**.
 
 ### Details Window Example:
-
-![alt text](../docs/Task_details_example.png)
+<img width="429" height="610" alt="image" src="https://github.com/user-attachments/assets/58e71aa1-1491-45b0-8cdc-8d9797026b2c" />
 
 - In the **"Create GitHub Branch"** window, select the correct **Repository**.  
   **Example**: `new-ge/API_6SEM_FRONT_END`.
@@ -29,7 +28,7 @@ To open a branch, follow these steps:
 
 ### Create GitHub Branch Window Example
 
-![docs/Create_branch_example.png](../docs/Create_branch_example.png)
+<img width="492" height="496" alt="image" src="https://github.com/user-attachments/assets/41409f17-c619-436b-ab0d-99fc2a0df07c" />
 
 ## Branch Strategy
 
