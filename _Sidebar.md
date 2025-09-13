@@ -1,4 +1,5 @@
 - [🏠 Home](Home)
 - [🌱 Branch Structure](Branch_Structure)
-- [❇️  Commit Standard](Commit_Standard)
+- [❇️ Commit Standard](Commit_Standard)
 - [📄 Product documentation](Product_documentation)
+- [👮‍♂️ rules_of_permanence](rules_of_permanence)
