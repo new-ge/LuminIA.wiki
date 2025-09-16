@@ -31,19 +31,27 @@
 
 ## 🏅 Challenge <a id="challenge"></a>
 
-### Challenge Description
+<details>
 
 The current situation shows that the support database no longer meets the operational needs: it does not fully ensure compliance with the law, does not provide enough clarity for audits, and does not facilitate historical or predictive analysis. This means that reports end up being rigid and repetitive, without offering a complete view for decision-makers. The modernization proposal aims to address these limitations, bringing greater security in data handling, transparency in action tracking, and dashboards that help each team level—from analysts to managers and strategic leaders—visualize exactly the information they need to work more efficiently.
+
+</details>
 
 ---
 
 ## 🏅 Solution <a id="solution"></a>
 
+<details>
+
 LuminIA is an integrated dashboard powered by artificial intelligence, carefully designed to facilitate and optimize management decision-making while continuously supporting analysts in handling support tickets. With strategic insights and the reinforcement of AI, LuminIA transforms complex information into concrete actions, making the entire support process more efficient, agile, intelligent, and aligned with business needs. All of this is provided by a modern, intuitive, and user-friendly tool, designed so that managers and analysts can quickly access data.
+
+</details>
 
 ---
 
 ## Non-Functional Requirements
+
+<details>
 
 | **ID** | **Title** |
 |--------|-----------|
@@ -55,9 +63,13 @@ LuminIA is an integrated dashboard powered by artificial intelligence, carefully
 | RNF06  | User Manual |
 | RNF07  | Database modeling |
 
+</details>
+
 ---
 
 ## Functional Requirements
+
+<details>
 
 | **ID** | **Persona**   | **Title**                           | **Description** |
 | ------ | ------------- | ----------------------------------- | --------------- |
@@ -88,11 +100,38 @@ LuminIA is an integrated dashboard powered by artificial intelligence, carefully
 | R25    | Admin         | Detailed logs                       | Store **complete logs of all operations**, including login/logout, data changes, deletions, report accesses, and filters applied. |
 | R26    | Analyst N1    | FAQ                                 | Provide an **automated FAQ** for level 1 analysts. |
 
+</details>
+
 ---
 
 ## 📋 Product Backlog <a id="backlog"></a>
 
-*(Backlog table translated but structure preserved – omitted here for brevity, follows the same format as requirements above.)*
+<details>
+
+|  **Rank** | **Épico** | **Prioridade** | **User Story** | **Sprint** | **Story Points** | **Status** | **Requisitos** |
+| :--: | :--------: | :------: | :----------: | :----: | :------------------: | :----: | :----:|
+| 1 | Dashboard de Indicadores de Suporte com IA | Alta | Como gestor ou analista de suporte, quero disponibilizar um FAQ com respostas às perguntas mais comuns dos clientes, para que eu possa reduzir o volume de chamados repetitivos e agilizar o atendimento. | 1 | 8 | Em andamento | R26, RNF04 |
+| 2 | Dashboard de Indicadores de Suporte com IA | Alta | Como gestor de suporte, quero visualizar o volume de chamados em aberto, para que possa saber quantos chamados ainda estão precisando de uma resposta. | 1 | 4 | Em andamento | R23, RNF02 |
+| 3 | Dashboard de Indicadores de Suporte com IA | Alta | Como gestor de suporte, quero visualizar o volume de chamados por período, com uma linha de tendência gerada por IA, para que possa identificar os picos de chamados e antecipar quais tipos de chamados têm maior probabilidade de ocorrer. | 1 | 11 | Em andamento | R23, RNF04 |
+| 4 | Dashboard de Indicadores de Suporte com IA | Alta | Como gestor de suporte, quero visualizar o tempo médio de resolução dos chamados, para que possa identificar se o atendimento está dentro dos padrões esperados. | 1 | 4 | Em andamento | R23 |
+| 5 | Dashboard de Indicadores de Suporte com IA | Alta | Como gestor de suporte, quero visualizar o volume de chamados que excederam o SLA, para que possa identificar atrasos, tomar ações corretivas e melhorar a eficiência da equipe de suporte. | 1 | 4 | Em andamento | R23 |
+| 6 | Dashboard de Indicadores de Suporte com IA | Alta | Como gestor de suporte, quero visualizar o volume de chamados reincidentes, para que possa identificar problemas recorrentes, reduzir retrabalho da equipe e melhorar a satisfação do cliente. | 1 | 4 | Em andamento | R23, RNF02 |
+| 7 | Dashboard de Indicadores de Suporte com IA | Alta | Como gestor de suporte, quero visualizar o volume de sentimento, usando uma IA para análise, para que possa identificar padrões recorrentes e a identificação rápida de chamados críticos. | 1 | 9 | Em andamento | R23, RNF04 |
+| 8 | Dashboard de Indicadores de Suporte com IA | Alta | Como gestor de suporte, quero filtrar por planos de SLA, equipe, status, período, prioridade, subcategoria e tag, para que possa analisar os dados segmentados e tomar decisões mais precisas. | 1 | 28 | Em andamento | R23 |
+| 9 | Dashboard de Indicadores de Suporte com IA | Alta | Como analista de suporte, quero visualizar o tempo médio de antecedência, para que eu possa entender se estou resolvendo os chamados com antecedência suficiente em relação ao prazo. | 2 | | Em andamento | R1 |
+| 10 | Dashboard de Indicadores de Suporte com IA | Alta | Como analista de suporte, quero visualizar o volume de chamados reincidentes, para que eu possa identificar quantos problemas estão retornando e melhorar a qualidade do atendimento. | 2 | | Em andamento | R2 |
+| 11 | Dashboard de Indicadores de Suporte com IA | Alta | Como analista de suporte, quero visualizar o volume de chamados com sentimento negativo, usando uma IA para análise, para que eu possa identificar padrões e atuar nos chamados mais críticos. | 2 | | Em andamento | R3, RNF04 |
+| 12 | Dashboard de Indicadores de Suporte com IA | Alta | Como analista de suporte, quero visualizar o volume de chamados por período, para que possa analisar a demanda de atendimento e identificar picos de chamados. | 2 | | Em andamento | R4 |
+| 13 | Dashboard de Indicadores de Suporte com IA | Alta | Como analista de suporte, quero filtrar por planos de SLA, status, prioridade, subcategoria e período, para que possa analisar os dados segmentados e melhorar o atendimento. | 2 | | Em andamento | R5, R6, R7, R8, R9 |
+| 14 | Gestão de Acessos | Média | Como administrador, quero criar diferentes níveis de acesso, para que eu possa controlar quem pode ver tais dados. | 3 | | Em andamento | R23, RNF05 |
+| 15 | Administração | Média | Como administrador, quero excluir usuários, para que possa revogar o acesso a aplicação. | 3 | | Em andamento | R24 RNF05 |
+| 16 | Administração | Média | Como administrador, quero criar usuários, para que possa conceder o acesso a aplicação. | 3 | | Em andamento | R24, RNF05 | 
+| 17 | Administração | Média | Como administrador, quero editar usuários, para que possa editar as informações dos usuários da aplicação. | 3 | | Em andamento | R24, RNF05 |
+| 18 | Login | Baixa | Como usuário da aplicação, quero realizar login com credenciais seguras, para que eu possa acessar apenas as funcionalidades autorizadas ao meu perfil. | 3 | | Em andamento | RNF05 |
+| 19 | Modernização dos dados | Alta | Como usuário da aplicação, quero que tenha uma modernização dos dados, para que possa acessar com mais facilidade os dados. | 1 | | Em andamento | RNF07 |
+| 20 | Manual do Usuário | Alta | Como usuário da aplicação, quero que tenha um manual do usuário, para que possa ver as funcionalidades e saber como mexer na aplicação | 3 | | Em andamento | RNF06 |
+
+</details>
 
 ---
 
