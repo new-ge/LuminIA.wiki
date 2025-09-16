@@ -37,8 +37,6 @@ The current situation shows that the support database no longer meets the operat
 
 </details>
 
----
-
 ## 🏅 Solution <a id="solution"></a>
 
 <details>
@@ -46,8 +44,6 @@ The current situation shows that the support database no longer meets the operat
 LuminIA is an integrated dashboard powered by artificial intelligence, carefully designed to facilitate and optimize management decision-making while continuously supporting analysts in handling support tickets. With strategic insights and the reinforcement of AI, LuminIA transforms complex information into concrete actions, making the entire support process more efficient, agile, intelligent, and aligned with business needs. All of this is provided by a modern, intuitive, and user-friendly tool, designed so that managers and analysts can quickly access data.
 
 </details>
-
----
 
 ## Non-Functional Requirements
 
@@ -64,8 +60,6 @@ LuminIA is an integrated dashboard powered by artificial intelligence, carefully
 | RNF07  | Database modeling |
 
 </details>
-
----
 
 ## Functional Requirements
 
@@ -102,8 +96,6 @@ LuminIA is an integrated dashboard powered by artificial intelligence, carefully
 
 </details>
 
----
-
 ## 📋 Product Backlog <a id="backlog"></a>
 
 <details>
@@ -133,22 +125,16 @@ LuminIA is an integrated dashboard powered by artificial intelligence, carefully
 
 </details>
 
----
-
 ## 🏃 DoR - Definition of Ready <a id="dor"></a>
 
 - Tasks broken down from User Stories  
 - Design ready in Figma  
 - User Stories with Acceptance Criteria  
 
----
-
 ## 🏆 DoD - Definition of Done <a id="dod"></a>
 
 - User manual  
 - Complete source code  
-
----
 
 ## 📅 Sprint Schedule <a id="sprint"></a>
 
@@ -158,7 +144,6 @@ LuminIA is an integrated dashboard powered by artificial intelligence, carefully
 | 🔖 **SPRINT 2** | 10/06 - 10/26 | [Sprint 2 Docs](./docs/processo/sprints/sprint-2/README.md) |
 | 🔖 **SPRINT 3** | 11/03 - 11/23 | [Sprint 3 Docs](./docs/processo/sprints/sprint-3/README.md) |
 
----
 
 ## 💻 Technologies <a id="technologies"></a>
 
@@ -172,8 +157,6 @@ LuminIA is an integrated dashboard powered by artificial intelligence, carefully
  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"></a>
  <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"></a>
 </h4>
-
----
 
 ## 🎓 Team <a id="team"></a>
 
