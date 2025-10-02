@@ -15,6 +15,78 @@ Rank | Epic | User Story | Story Points | Requirements | Status
 20 | Data Modernization | As a system user, I want my personal data to be handled in compliance with LGPD, so that I have security, transparency, and ease to access, correct, or delete my own data. | 3 | RNF01 | In progress
 
 
+## Planned Deliveries
+- Data modernization;
+- Process database according to LGPD;
+- Automated FAQ (AI);
+- Visualization of open ticket volume;
+- Visualization of ticket volume by period and trend line (AI);
+- Visualization of average resolution time;
+- Visualization of ticket volume that exceeded SLA;
+- Visualization of recurring ticket volume;
+- Visualization of sentiment volume per ticket (AI);
+- Filters by SLA, team, status, period, priority, subcategory, and tag;
+
+## Completed Deliveries
+- Data modernization;
+- Visualization of open ticket volume;
+- Visualization of ticket volume by period and trend line (AI);
+- Visualization of average resolution time;
+- Visualization of ticket volume that exceeded SLA;
+- Visualization of recurring ticket volume;
+- Visualization of sentiment volume per ticket (AI);
+- Filters by SLA, team, status, period, priority, subcategory, and tag;
+
+## ❌ Uncompleted Deliveries (postponed to Sprint 2)
+
+Process database according to LGPD
+- Reason: Alignment dependency.
+- Resume and complete in Sprint 2.
+
+Automated FAQ (AI)
+- Reason: Within the promised visualization, this item no longer made sense.
+- Next step: Reprioritize for Sprint 2.
+
+## Main Challenges of the Sprint
+
+- Understanding and measuring the team’s velocity
+As this was the first sprint with a new team, it was difficult to define a realistic average capacity, resulting in less accurate estimates.</p>
+
+- Working with new technologies adopted (Python, FastAPI, and MongoDB) <br>
+It was necessary to study these technologies in depth, with a special focus on object-oriented Python, to ensure delivery quality.
+
+- Achieving a complete and integrated view of the overall project
+Due to changes in the API structure, we had to seek clarifications directly from the client to resolve several questions.
+
+## Lessons Learned
+
+- Need for more accurate time estimates for tasks
+The team has varying levels of knowledge, so estimates should consider each member’s velocity.
+
+- More attention when approving tasks
+We missed some UX details in the front-end that, while small, made a significant difference in the delivery of the first sprint.
+
+
+## DoR - Definition of Ready
+
+Criterion | Description
+-- | --
+Clarity in Description | The User Story is written in the format “As a [persona], I want [action] so that [objective]”
+Acceptance Criteria Defined | The story has objective criteria indicating what is needed to consider it completed.
+Independent | The story can be implemented without depending on another task in the same Sprint.
+Shared Understanding | The entire team understands the purpose of the story.
+Estimable | The story has been pointed according to the task’s effort.
+Supporting Documents | Supporting code is always available for consultation.
+Agreed Technical Criteria | Frontend and Backend requirements have been clearly separated.
+
+## DoD - Definition of Done
+Criterion | Description
+-- | --
+Acceptance Criteria Met | All test scenarios of the story were executed and approved.
+Integration with other parts tested | The interfaces between Frontend and Backend were validated.
+Developer Testing | The code was tested by the developer who created it.
+Ready for Deployment | The item is tested, validated, and can be integrated into the final product.
+
 ## Sprint 2
 Rank | Epic | User Story | Story Points | Requirements | Status
 -- | -- | -- | -- | -- | --
