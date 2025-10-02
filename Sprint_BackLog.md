@@ -37,7 +37,7 @@ Rank | Epic | User Story | Story Points | Requirements | Status
 - Visualization of sentiment volume per ticket (AI);
 - Filters by SLA, team, status, period, priority, subcategory, and tag;
 
-## ❌ Uncompleted Deliveries (postponed to Sprint 2)
+## Uncompleted Deliveries (postponed to Sprint 2)
 
 Process database according to LGPD
 - Reason: Alignment dependency.
