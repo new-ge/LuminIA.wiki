@@ -1,6 +1,6 @@
 # API 6th Semester DB
 
-# PRO4TECH
+# PRO4TECH - LuminIA
 
 <p align="center">
       <img width="200" alt="image" src="https://github.com/user-attachments/assets/05505bd0-dabc-41d4-abd2-e554d3df66f7" />
@@ -140,10 +140,9 @@ LuminIA is an integrated dashboard powered by artificial intelligence, carefully
 
 | Sprint          |    Period    | Documentation                                     |
 | --------------- | :----------: | ------------------------------------------------ |
-| 🔖 **SPRINT 1** | 09/08 - 09/28 | [Sprint 1 Docs](./docs/processo/sprints/sprint-1/README.md) |
+| 🔖 **SPRINT 1** | 09/08 - 09/28 | [Sprint 1 Docs](../../wiki/Sprint_BackLog) |
 | 🔖 **SPRINT 2** | 10/06 - 10/26 | [Sprint 2 Docs](./docs/processo/sprints/sprint-2/README.md) |
 | 🔖 **SPRINT 3** | 11/03 - 11/23 | [Sprint 3 Docs](./docs/processo/sprints/sprint-3/README.md) |
-
 
 ## 💻 Technologies <a id="technologies"></a>
 
@@ -155,7 +154,8 @@ LuminIA is an integrated dashboard powered by artificial intelligence, carefully
  <a href="https://www.figma.com/"><img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/></a>
  <a href="https://pandas.pydata.org/"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"></a>
  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"></a>
- <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"></a>
+ <a href="https://facebook.github.io/prophet/"><img src="https://img.shields.io/badge/Prophet-6F4E37?style=for-the-badge&logo=prophet&logoColor=white"></a>
+ <a href="https://github.com/flairNLP/flair/"><img src="https://img.shields.io/badge/Flair-FF6F00?style=for-the-badge&logo=flair&logoColor=white"></a>
 </h4>
 
 ## 🎓 Team <a id="team"></a>
