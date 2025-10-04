@@ -140,7 +140,7 @@ LuminIA is an integrated dashboard powered by artificial intelligence, carefully
 
 | Sprint          |    Period    | Documentation                                     |
 | --------------- | :----------: | ------------------------------------------------ |
-| 🔖 **SPRINT 1** | 09/08 - 09/28 | [Sprint 1 Docs](../../wiki/Sprint_BackLog) |
+| 🔖 **SPRINT 1** | 09/08 - 09/28 | [Sprint 1 Docs](../../LuminIA/wiki/Sprint_BackLog) |
 | 🔖 **SPRINT 2** | 10/06 - 10/26 | [Sprint 2 Docs](./docs/processo/sprints/sprint-2/README.md) |
 | 🔖 **SPRINT 3** | 11/03 - 11/23 | [Sprint 3 Docs](./docs/processo/sprints/sprint-3/README.md) |
 
