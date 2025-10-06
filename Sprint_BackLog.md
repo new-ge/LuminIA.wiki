@@ -74,7 +74,7 @@ Clarity in Description | The User Story is written in the format “As a [person
 Acceptance Criteria Defined | The story has objective criteria indicating what is needed to consider it completed.
 Independent | The story can be implemented without depending on another task in the same Sprint.
 Shared Understanding | The entire team understands the purpose of the story.
-Estimable | The story has been pointed according to the task’s effort.
+Estimable | The story has been pointed based on the total effort of its tasks.
 Supporting Documents | Supporting code is always available for consultation.
 Agreed Technical Criteria | Frontend and Backend requirements have been clearly separated.
 Figma Prototype | Figma prototype is ready and has been validated with the client.
@@ -108,7 +108,7 @@ Clarity in Description | The User Story is written in the format “As a [person
 Acceptance Criteria Defined | The story has objective criteria indicating what is needed to consider it completed.
 Independent | The story can be implemented without depending on another task in the same Sprint.
 Shared Understanding | The entire team understands the purpose of the story.
-Estimable | The story has been pointed according to the task’s effort.
+Estimable | The story has been pointed based on the total effort of its tasks.
 Supporting Documents | Supporting code is always available for consultation.
 Agreed Technical Criteria | Frontend and Backend requirements have been clearly separated.
 Figma Prototype | Figma prototype is ready and has been validated with the client.
