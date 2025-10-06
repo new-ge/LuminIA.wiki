@@ -87,6 +87,9 @@ Integration with other parts tested | The interfaces between Frontend and Backen
 Developer Testing | The code was tested by the developer who created it.
 Ready for Deployment | The item is tested, validated, and can be integrated into the final product.
 
+## Sprint 1 Video
+![Sprint-1-Luminia](https://github.com/user-attachments/assets/19ca7fab-dca7-40cf-a2e3-b4688e7b2170)
+
 ## Sprint 2
 Rank | Epic | User Story | Story Points | Requirements | Status
 :--: | :--: | :--: | :--: | :--: | :--:
