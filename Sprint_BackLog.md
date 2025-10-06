@@ -77,6 +77,7 @@ Shared Understanding | The entire team understands the purpose of the story.
 Estimable | The story has been pointed according to the task’s effort.
 Supporting Documents | Supporting code is always available for consultation.
 Agreed Technical Criteria | Frontend and Backend requirements have been clearly separated.
+Figma Prototype | Figma prototype is ready and has been validated with the client.
 
 ## DoD - Definition of Done
 Criterion | Description
@@ -98,6 +99,27 @@ Rank | Epic | User Story | Story Points | Requirements | Status
 20 | Data Modernization | As a system user, I want my personal data to be handled in compliance with LGPD, so that I have security, transparency, and ease to access, correct, or delete my own data. | 3 | RNF01 | In progress
 22 | AI Support Indicators Dashboard | As a support analyst, I want to view open tickets so that I can work on unresolved cases. | 3 | R27 | In progress
 23 | AI Support Indicators Dashboard | As a support analyst, I want to view tickets that have exceeded the SLA so that I can identify priority issues and act quickly to reduce delays in service. | 3 | R28 | In progress
+
+## DoR - Definition of Ready
+
+Criterion | Description
+:--: | :--:
+Clarity in Description | The User Story is written in the format “As a [persona], I want [action] so that [objective]”
+Acceptance Criteria Defined | The story has objective criteria indicating what is needed to consider it completed.
+Independent | The story can be implemented without depending on another task in the same Sprint.
+Shared Understanding | The entire team understands the purpose of the story.
+Estimable | The story has been pointed according to the task’s effort.
+Supporting Documents | Supporting code is always available for consultation.
+Agreed Technical Criteria | Frontend and Backend requirements have been clearly separated.
+Figma Prototype | Figma prototype is ready and has been validated with the client.
+
+## DoD - Definition of Done
+Criterion | Description
+:--: | :--:
+Acceptance Criteria Met | All test scenarios of the story were executed and approved.
+Integration with other parts tested | The interfaces between Frontend and Backend were validated.
+Developer Testing | The code was tested by the developer who created it.
+Ready for Deployment | The item is tested, validated, and can be integrated into the final product.
 
 ## Sprint 3
 Rank | Epic | User Story | Story Points | Requirements | Status
