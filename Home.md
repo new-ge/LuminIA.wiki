@@ -8,15 +8,18 @@
 </p>
 
 <p align="center">
-  | <a href ="#challenge"> Challenge</a>  |
-  <a href ="#solution"> Solution</a>  |   
-  <a href ="#backlog"> Product Backlog</a>  |
-  <a href ="#dor">DoR</a>  |
-  <a href ="#dod">DoD</a>  |
-  <a href ="#sprint"> Sprint Schedule</a>  |
-  <a href ="#technologies">Technologies</a> |
-  <a href ="#manual">Installation Guide</a>  | 
+ |<a href ="#challenge"> Challenge </a>  |
+  <a href ="#solution"> Solution </a>  | 
+  <a href ="#non_functional_requirements"> Non-Functional Requirements </a>  |
+  <a href ="#functional_requirements"> Functional Requirements </a>  |
+  <a href ="#backlog"> Product Backlog </a>  |
+  <a href ="#dor"> DoR </a>  |
+  <a href ="#dod"> DoD </a>  |
+  <a href ="#sprint"> Sprint Schedule </a>  |
+  <a href ="#technologies"> Technologies </a> | 
+  <a href ="#burndown"> Burndown</a> | 
   <a href ="#team"> Team</a> |
+  <a href ="#more_information"> More Information </a> |
 </p>
 
 > Project Status: In development... 🚧  
@@ -45,7 +48,7 @@ LuminIA is an integrated dashboard powered by artificial intelligence, carefully
 
 </details>
 
-## Non-Functional Requirements
+## Non-Functional Requirements <a id="non_functional_requirements"></a>
 
 <details>
 
@@ -61,38 +64,40 @@ LuminIA is an integrated dashboard powered by artificial intelligence, carefully
 
 </details>
 
-## Functional Requirements
+## Functional Requirements <a id="functional_requirements"></a>
 
 <details>
 
-| **ID** | **Persona**   | **Title**                           | **Description** |
-| ------ | ------------- | ----------------------------------- | --------------- |
-| R1     | Analyst       | Average lead time                   | The system must display a card showing the **average lead time**, allowing the Analyst (N1, N2, or N3) to evaluate the team’s performance, specifically the average time gained per resolved or closed ticket. |
-| R2     | Analyst       | Ticket recurrence volume            | The system must display a card with the number of **recurring tickets**, allowing the Analyst to analyze the team’s performance by identifying how many resolved or closed cases reverted to a previous status within the workflow. |
-| R3     | Analyst       | Negative ticket volume              | The system must display a chart with the number of **poorly rated tickets**, allowing the Analyst to monitor demand. |
-| R4     | Analyst       | Ticket volume by period             | The system must display a chart showing the **number of tickets within selectable periods**, allowing the Analyst to retroactively analyze team performance. |
-| R5     | Analyst       | SLA filter                          | The system must allow the Analyst to apply an **SLA filter**, providing feedback on cards and charts segmented by client type: Standard, VIP, or Extended. |
-| R6     | Analyst       | Status filter                       | The system must allow the Analyst to apply a **status filter**, providing feedback on cards and charts segmented by ticket status: Open, In Progress, Awaiting Client, Resolved, or Closed. |
-| R7     | Analyst       | Priority filter                     | The system must allow the Analyst to apply a **priority filter**, providing feedback on cards and charts segmented by ticket priority: Low, Medium, High, or Critical. |
-| R8     | Analyst       | Subcategory filter                  | The system must allow the Analyst to apply a **subcategory filter**, providing feedback on cards and charts segmented by ticket subcategory: System error, Slowness, Unavailable functionality, Login issues, Permissions, User registration, Reports, Export, and Data inconsistencies. |
-| R9     | Analyst       | Period filter                       | The system must allow the Analyst to apply a **period filter**, providing feedback on cards and charts for tickets within a selected date range. |
-| R10    | Product Owner | Total open tickets                  | The system must display a card showing the **total number of open tickets** across all supervised teams. |
-| R11    | Product Owner | Ticket volume by period             | The system must display a chart with the **number of tickets in selectable periods** across all supervised teams. |
-| R12    | Product Owner | Average resolution time             | The system must display a chart or card showing the **average time taken to resolve tickets** across all supervised teams. |
-| R13    | Product Owner | SLA exceeded tickets                | The system must display a card identifying **tickets exceeding SLA** across all supervised teams. |
-| R14    | Product Owner | Team recurrence volume              | The system must display a chart or card with the **number of recurring tickets** across all supervised teams. |
-| R15    | Product Owner | Sentiment analysis                  | The system must display a chart with the number of **poorly rated tickets**, providing insights into complaints. |
-| R16    | Product Owner | SLA filter                          | The system must allow the PO to apply an **SLA filter**, segmenting cards and charts by client type: Standard, VIP, or Extended. |
-| R17    | Product Owner | Team filter                         | The system must allow the PO to apply a **team filter**, segmenting cards and charts by team. |
-| R18    | Product Owner | Status filter                       | The system must allow the PO to apply a **status filter**, segmenting cards and charts by ticket status. |
-| R19    | Product Owner | Period filter                       | The system must allow the PO to apply a **period filter**, segmenting tickets by date range. |
-| R20    | Product Owner | Priority filter                     | The system must allow the PO to apply a **priority filter**, segmenting cards and charts by ticket priority. |
-| R21    | Product Owner | Subcategory filter                  | The system must allow the PO to apply a **subcategory filter**, segmenting cards and charts by ticket subcategory. |
-| R22    | Product Owner | Tag filter                          | The system must allow the PO to apply a **tag filter**, segmenting cards and charts by tags such as: Urgent, Review, Bug, Request, Improvement, Finance, HR, IT, Duplicate, and Follow-up. |
-| R23    | Manager       | Global access to data               | The system must display all PO-level dashboards but extended to all available teams. |
-| R24    | Admin         | User and permission management      | Allow the Admin to: <br>• Create, edit, and delete users.<br>• Define profiles and permissions by hierarchy.<br>• Ensure users see only authorized data.<br>• Delete user data upon request (LGPD compliance).<br>**Expected behavior:** logs of all user management actions. |
-| R25    | Admin         | Detailed logs                       | Store **complete logs of all operations**, including login/logout, data changes, deletions, report accesses, and filters applied. |
-| R26    | Analyst N1    | FAQ                                 | Provide an **automated FAQ** for level 1 analysts. |
+| **ID** | **Persona**   | **Title**                   | **Description** |
+| :------: | :-------------: | :---------------------------: | :---------------: |
+| R1     | Analyst       | Average lead time           | The system should display a card showing the **average lead time**, allowing the Analyst (N1, N2, or N3) to analyze their team’s performance, specifically the average time gained per resolved or closed ticket. |
+| R2     | Analyst       | Recurring tickets volume    | The system should display a card showing the **number of recurring tickets**, allowing the Analyst (N1, N2, or N3) to analyze team performance by identifying cases marked as resolved or closed that returned to a previous status. |
+| R3     | Analyst       | Negative tickets volume     | The system should display a chart showing the **number of poorly rated tickets**, providing awareness of demand. |
+| R4     | Analyst       | Tickets volume by period    | The system should display a chart showing the **number of tickets over selectable periods**, allowing the Analyst to analyze team performance retroactively. |
+| R5     | Analyst       | SLA filter                  | The system should allow the Analyst to apply an **SLA filter** on tickets, showing feedback in cards and charts by customer type: Standard, VIP, or Extended. |
+| R6     | Analyst       | Status filter               | The system should allow the Analyst to apply a **status filter**, showing feedback in cards and charts by ticket status: Open, In Progress, Waiting for Customer, Resolved, and Closed. |
+| R7     | Analyst       | Priority filter             | The system should allow the Analyst to apply a **priority filter**, showing feedback in cards and charts by priority: Low, Medium, High, and Critical. |
+| R8     | Analyst       | Subcategory filter          | The system should allow the Analyst to apply a **subcategory filter**, showing feedback in cards and charts by subcategory: System Error, Slowness, Unavailable Functionality, Login Issues, Permissions, User Registration, Reports, Export, and Inconsistent Data. |
+| R9     | Analyst       | Period filter               | The system should allow the Analyst to apply a **period filter**, providing feedback in cards and charts between two dates. |
+| R10    | Product Owner | Total open tickets          | The system should display a card showing the **total number of open tickets** across all supervised teams, to analyze demand status. |
+| R11    | Product Owner | Tickets volume by period    | The system should display a chart showing the **number of tickets over selectable periods** across all supervised teams, to analyze demand over time. |
+| R12    | Product Owner | Average resolution time     | The system should display a chart or card with the **average time taken to resolve tickets** across all supervised teams, to analyze average resolution performance. |
+| R13    | Product Owner | SLA exceeded tickets        | The system should display a card identifying **tickets exceeding SLA** across all supervised teams, to analyze delays. |
+| R14    | Product Owner | Recurring tickets volume    | The system should display a chart or card with the **number of recurring tickets** across all supervised teams. |
+| R15    | Product Owner | Sentiment analysis          | The system should display a chart showing the **number of poorly rated tickets** across all supervised teams. |
+| R16    | Product Owner | SLA filter                  | The system should allow the PO to apply an **SLA filter**, showing feedback in cards and charts by customer type: Standard, VIP, or Extended. |
+| R17    | Product Owner | Team filter                 | The system should allow the PO to apply a **team filter**, showing feedback in cards and charts by selected team. |
+| R18    | Product Owner | Status filter               | The system should allow the PO to apply a **status filter**, showing feedback by ticket status: Open, In Progress, Waiting for Customer, Resolved, and Closed. |
+| R19    | Product Owner | Period filter               | The system should allow the PO to apply a **period filter**, showing feedback in cards and charts between two dates. |
+| R20    | Product Owner | Priority filter             | The system should allow the PO to apply a **priority filter**, showing feedback in cards and charts by priority: Low, Medium, High, and Critical. |
+| R21    | Product Owner | Subcategory filter          | The system should allow the PO to apply a **subcategory filter**, showing feedback in cards and charts by subcategory. |
+| R22    | Product Owner | Tag filter                  | The system should allow the PO to apply a **tag filter**, showing feedback in cards and charts by tag: Urgent, Review, Bug, Request, Improvement, Finance, HR, IT, Duplicate, and Follow-up. |
+| R23    | Manager       | Global data access          | The system should display all charts, cards, and filters available to the PO level, but managers will have access to all teams. |
+| R24    | Admin         | User and permission management | Allow the administrator to: <br>• Create, edit, and delete users.<br>• Define profiles and permissions by hierarchy level.<br>• Ensure users only see authorized data.<br>• Delete user data when requested (LGPD compliance). <br>**Expected behavior:** logs of creation, editing, and deletion of users. |
+| R25    | Admin         | Detailed logs               | Store **complete logs of all operations**, including login/logout, data changes, deletions, report access, and filters applied. <br>**Objective:** ensure traceability and audit. |
+| R26    | Analyst N1    | FAQ                         | Provide an **automated FAQ** for Level 1 Analysts. |
+| R27 | Analyst | Opened tickets volume | The system should display a card showing the number of open tickets, allowing the Analyst (N1, N2, or N3) to work on unresolved cases and track team performance. |
+| R28 | Analyst | Tickets exceeding SLA volume | The system should display a card showing the number of tickets exceeding SLA, allowing the Analyst (N1, N2, or N3) to identify priority issues and act quickly to reduce delays in service. |
 
 </details>
 
