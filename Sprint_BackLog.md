@@ -14,6 +14,13 @@ Rank | Epic | User Story | Story Points | Requirements | Status
 19 | Data Modernization | As a system user, I want data modernization, so that I can access data more easily. | 3 | RNF07 | Done
 20 | Data Modernization | As a system user, I want my personal data to be handled in compliance with LGPD, so that I have security, transparency, and ease to access, correct, or delete my own data. | 3 | RNF01 | In progress
 
+## Goals Sprint 1
+
+Metric | Points
+:--: | :--:
+Team Capacity | 70 points
+Sprint Goal | 67 points
+Sprint Forecast (non-committed items) | 11 points
 
 ## Planned Deliveries
 - Data modernization;
@@ -103,6 +110,14 @@ Rank | Epic | User Story | Story Points | Requirements | Status
 22 | AI Support Indicators Dashboard | As a support analyst, I want to view open tickets so that I can work on unresolved cases. | 3 | R27 | In progress
 23 | AI Support Indicators Dashboard | As a support analyst, I want to view tickets that have exceeded the SLA so that I can identify priority issues and act quickly to reduce delays in service. | 3 | R28 | In progress
 
+## Goals Sprint 2
+
+Metric | Points
+:--: | :--:
+Team Capacity | 40 points
+Sprint Goal | 33 points
+Sprint Forecast (non-committed items) | 0 points
+ 
 ## DoR - Definition of Ready
 
 Criterion | Description
