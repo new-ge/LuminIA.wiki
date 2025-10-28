@@ -100,15 +100,15 @@ Ready for Deployment | The item is tested, validated, and can be integrated into
 ## Sprint 2
 Rank | Epic | User Story | Story Points | Requirements | Status
 :--: | :--: | :--: | :--: | :--: | :--:
-1 | AI Support Indicators Dashboard | As a support analyst N1, I want to provide a FAQ with answers to the most common customer questions, so that I can reduce repetitive tickets and speed up service. | 8 | R26, RNF04 | In progress
-9 | AI Support Indicators Dashboard | As a support analyst, I want to see the average lead time, so that I can understand if I’m solving tickets ahead of deadlines. | 3 | R1 | In progress
-10 | AI Support Indicators Dashboard | As a support analyst, I want to see the volume of recurring tickets, so that I can identify how many issues are coming back and improve service quality. | 3 | R2 | In progress
-11 | AI Support Indicators Dashboard | As a support analyst, I want to see the volume of negative sentiment tickets using AI analysis, so that I can identify patterns and act on the most critical tickets. | 3 | R3, RNF04 | In progress
-12 | AI Support Indicators Dashboard | As a support analyst, I want to see the ticket volume by period, so that I can analyze demand and identify peaks in requests. | 3 | R4 | In progress
-13 | AI Support Indicators Dashboard | As a support analyst, I want to filter by SLA plans, status, priority, subcategory, and period, so that I can analyze segmented data and improve support. | 4 | R5, R6, R7, R8, R9 | In progress
+1 | AI Support Indicators Dashboard | As a support analyst N1, I want to provide a FAQ with answers to the most common customer questions, so that I can reduce repetitive tickets and speed up service. | 8 | R26, RNF04 | Done
+9 | AI Support Indicators Dashboard | As a support analyst, I want to see the average lead time, so that I can understand if I’m solving tickets ahead of deadlines. | 3 | R1 | Done
+10 | AI Support Indicators Dashboard | As a support analyst, I want to see the volume of recurring tickets, so that I can identify how many issues are coming back and improve service quality. | 3 | R2 | Done
+11 | AI Support Indicators Dashboard | As a support analyst, I want to see the volume of negative sentiment tickets using AI analysis, so that I can identify patterns and act on the most critical tickets. | 3 | R3, RNF04 | Done
+12 | AI Support Indicators Dashboard | As a support analyst, I want to see the ticket volume by period, so that I can analyze demand and identify peaks in requests. | 3 | R4 | Done
+13 | AI Support Indicators Dashboard | As a support analyst, I want to filter by SLA plans, status, priority, subcategory, and period, so that I can analyze segmented data and improve support. | 4 | R5, R6, R7, R8, R9 | Done
 20 | Data Modernization | As a system user, I want my personal data to be handled in compliance with LGPD, so that I have security, transparency, and ease to access, correct, or delete my own data. | 3 | RNF01 | In progress
-22 | AI Support Indicators Dashboard | As a support analyst, I want to view open tickets so that I can work on unresolved cases. | 3 | R27 | In progress
-23 | AI Support Indicators Dashboard | As a support analyst, I want to view tickets that have exceeded the SLA so that I can identify priority issues and act quickly to reduce delays in service. | 3 | R28 | In progress
+22 | AI Support Indicators Dashboard | As a support analyst, I want to view open tickets so that I can work on unresolved cases. | 3 | R27 | Done
+23 | AI Support Indicators Dashboard | As a support analyst, I want to view tickets that have exceeded the SLA so that I can identify priority issues and act quickly to reduce delays in service. | 3 | R28 | Done
 
 ## Goals Sprint 2
 
