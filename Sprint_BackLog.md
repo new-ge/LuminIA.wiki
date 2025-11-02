@@ -141,7 +141,7 @@ Ready for Deployment | The item is tested, validated, and can be integrated into
 
 ## Sprint 3
 Rank | Epic | User Story | Story Points | Requirements | Status
--- | -- | -- | -- | -- | --
+:--: | :--: | :--: | :--: | :--: | :--:
 14 | Access Management | As an administrator, I want to create different access levels, so that I can control who can see certain data. | 7 | R23, RNF05 | In progress
 15 | Administration | As an administrator, I want to delete users, so that I can revoke application access. | 4 | R24, RNF05 | In progress
 16 | Administration | As an administrator, I want to create users, so that I can grant access to the application. | 11 | R24, RNF05 | In progress
