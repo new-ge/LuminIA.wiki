@@ -142,9 +142,9 @@ Ready for Deployment | The item is tested, validated, and can be integrated into
 ## Sprint 3
 Rank | Epic | User Story | Story Points | Requirements | Status
 -- | -- | -- | -- | -- | --
-14 | Access Management | As an administrator, I want to create different access levels, so that I can control who can see certain data. | – | R23, RNF05 | In progress
-15 | Administration | As an administrator, I want to delete users, so that I can revoke application access. | – | R24, RNF05 | In progress
-16 | Administration | As an administrator, I want to create users, so that I can grant access to the application. | – | R24, RNF05 | In progress
-17 | Administration | As an administrator, I want to edit users, so that I can update application user information. | – | R24, RNF05 | In progress
-18 | Login | As an application user, I want to log in with secure credentials, so that I can only access features authorized for my profile. | – | RNF05 | In progress
-21 | User Manual | As an application user, I want a user manual, so that I can see features and know how to use the application. | – | RNF06 | In progress
+14 | Access Management | As an administrator, I want to create different access levels, so that I can control who can see certain data. | 7 | R23, RNF05 | In progress
+15 | Administration | As an administrator, I want to delete users, so that I can revoke application access. | 4 | R24, RNF05 | In progress
+16 | Administration | As an administrator, I want to create users, so that I can grant access to the application. | 11 | R24, RNF05 | In progress
+17 | Administration | As an administrator, I want to edit users, so that I can update application user information. | 11 | R24, RNF05 | In progress
+18 | Login | As an application user, I want to log in with secure credentials, so that I can only access features authorized for my profile. | 5 | RNF05 | In progress
+21 | User Manual | As an application user, I want a user manual, so that I can see features and know how to use the application. | 5 | RNF06 | In progress
