@@ -95,7 +95,7 @@ Developer Testing | The code was tested by the developer who created it.
 Ready for Deployment | The item is tested, validated, and can be integrated into the final product.
 
 ## Sprint 1 Video
-![Sprint-1-Luminia](https://github.com/user-attachments/assets/19ca7fab-dca7-40cf-a2e3-b4688e7b2170)
+https://github.com/user-attachments/assets/04ccedc8-7342-45a9-bb08-f8abf28789a4
 
 ## Sprint 2
 Rank | Epic | User Story | Story Points | Requirements | Status
@@ -117,6 +117,43 @@ Metric | Points
 Team Capacity | 40 points
 Sprint Goal | 33 points
 Sprint Forecast (non-committed items) | 0 points
+
+## Planned Deliveries
+- Process database according to LGPD;
+- Automated FAQ (AI);
+- Visualization of open ticket volume;
+- Visualization of ticket volume by period;
+- Visualization of average resolution time;
+- Visualization of ticket volume that exceeded SLA;
+- Visualization of recurring ticket volume;
+- Visualization of sentiment negative volume per ticket (AI);
+- Filters by SLA, status, period, priority and subcategory;
+
+## Completed Deliveries
+- Automated FAQ (AI);
+- Visualization of open ticket volume;
+- Visualization of ticket volume by period;
+- Visualization of average resolution time;
+- Visualization of ticket volume that exceeded SLA;
+- Visualization of recurring ticket volume;
+- Visualization of sentiment negative volume per ticket (AI);
+- Filters by SLA, status, period, priority and subcategory;
+
+## Uncompleted Deliveries (postponed to Sprint 3)
+
+*Process database according to LGPD*
+- *Reason*: Validation dependency.
+- *Next step:* Resume and complete in Sprint 3.
+
+## Main Challenges of the Sprint
+
+- Reduced communication impacted the sprint goal <br>
+The team communicated less with each other, leading to uncertainty about what was being delivered and resulting in more questions.
+
+## Lessons Learned
+
+- Foster better team communication.
+Team members need to understand the impact of their deliverables on the application as a whole.
  
 ## DoR - Definition of Ready
 
@@ -139,6 +176,9 @@ Integration with other parts tested | The interfaces between Frontend and Backen
 Developer Testing | The code was tested by the developer who created it.
 Ready for Deployment | The item is tested, validated, and can be integrated into the final product.
 
+## Sprint 2 Video
+https://github.com/user-attachments/assets/119ad2f1-d110-49b5-888c-ce5e9d293e05
+
 ## Sprint 3
 Rank | Epic | User Story | Story Points | Requirements | Status
 :--: | :--: | :--: | :--: | :--: | :--:
@@ -148,3 +188,32 @@ Rank | Epic | User Story | Story Points | Requirements | Status
 17 | Administration | As an administrator, I want to edit users, so that I can update application user information. | 11 | R24, RNF05 | In progress
 18 | Login | As an application user, I want to log in with secure credentials, so that I can only access features authorized for my profile. | 5 | RNF05 | In progress
 21 | User Manual | As an application user, I want a user manual, so that I can see features and know how to use the application. | 5 | RNF06 | In progress
+
+## Goals Sprint 3
+
+Metric | Points
+:--: | :--:
+Team Capacity | 40 points
+Sprint Goal | 38 points
+Sprint Forecast (non-committed items) | 5 points
+ 
+## DoR - Definition of Ready
+
+Criterion | Description
+:--: | :--:
+Clarity in Description | The User Story is written in the format “As a [persona], I want [action] so that [objective]”
+Acceptance Criteria Defined | The story has objective criteria indicating what is needed to consider it completed.
+Independent | The story can be implemented without depending on another task in the same Sprint.
+Shared Understanding | The entire team understands the purpose of the story.
+Estimable | The story has been pointed based on the total effort of its tasks.
+Supporting Documents | Supporting code is always available for consultation.
+Agreed Technical Criteria | Frontend and Backend requirements have been clearly separated.
+Figma Prototype | Figma prototype is ready and has been validated with the client.
+
+## DoD - Definition of Done
+Criterion | Description
+:--: | :--:
+Acceptance Criteria Met | All test scenarios of the story were executed and approved.
+Integration with other parts tested | The interfaces between Frontend and Backend were validated.
+Developer Testing | The code was tested by the developer who created it.
+Ready for Deployment | The item is tested, validated, and can be integrated into the final product.
