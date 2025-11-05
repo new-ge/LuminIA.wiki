@@ -106,7 +106,7 @@ Rank | Epic | User Story | Story Points | Requirements | Status
 11 | AI Support Indicators Dashboard | As a support analyst, I want to see the volume of negative sentiment tickets using AI analysis, so that I can identify patterns and act on the most critical tickets. | 3 | R3, RNF04 | Done
 12 | AI Support Indicators Dashboard | As a support analyst, I want to see the ticket volume by period, so that I can analyze demand and identify peaks in requests. | 3 | R4 | Done
 13 | AI Support Indicators Dashboard | As a support analyst, I want to filter by SLA plans, status, priority, subcategory, and period, so that I can analyze segmented data and improve support. | 4 | R5, R6, R7, R8, R9 | Done
-20 | Data Modernization | As a system user, I want my personal data to be handled in compliance with LGPD, so that I have security, transparency, and ease to access, correct, or delete my own data. | 3 | RNF01 | In progress
+20 | Data Modernization | As a system user, I want my personal data to be handled in compliance with LGPD, so that I have security, transparency, and ease to access, correct, or delete my own data. | 3 | RNF01 | Done
 22 | AI Support Indicators Dashboard | As a support analyst, I want to view open tickets so that I can work on unresolved cases. | 3 | R27 | Done
 23 | AI Support Indicators Dashboard | As a support analyst, I want to view tickets that have exceeded the SLA so that I can identify priority issues and act quickly to reduce delays in service. | 3 | R28 | Done
 
@@ -147,12 +147,12 @@ Sprint Forecast (non-committed items) | 0 points
 
 ## Main Challenges of the Sprint
 
-- Reduced communication impacted the sprint goal <br>
+- Reduced communication impacted the sprint goal. <br>
 The team communicated less with each other, leading to uncertainty about what was being delivered and resulting in more questions.
 
 ## Lessons Learned
 
-- Foster better team communication.
+- Foster better team communication. <br>
 Team members need to understand the impact of their deliverables on the application as a whole.
  
 ## DoR - Definition of Ready
