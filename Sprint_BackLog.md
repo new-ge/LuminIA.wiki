@@ -130,6 +130,7 @@ Sprint Forecast (non-committed items) | 0 points
 - Filters by SLA, status, period, priority and subcategory;
 
 ## Completed Deliveries
+- Process database according to LGPD;
 - Automated FAQ (AI);
 - Visualization of open ticket volume;
 - Visualization of ticket volume by period;
