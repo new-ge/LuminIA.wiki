@@ -142,9 +142,7 @@ Sprint Forecast (non-committed items) | 0 points
 
 ## Uncompleted Deliveries (postponed to Sprint 3)
 
-*Process database according to LGPD*
-- *Reason*: Validation dependency.
-- *Next step:* Resume and complete in Sprint 3.
+- All planned deliveries were completed in this sprint.
 
 ## Main Challenges of the Sprint
 
