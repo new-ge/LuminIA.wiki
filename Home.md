@@ -23,10 +23,6 @@
 </p>
 
 > Project Status: In development... 🚧  
->
-> Test Report: In development... 🚧 [PDF](docs/201302063.jpeg) 📊  
->
-> Documentation Folder: In development... 🚧 [Link](docs/201302063.jpeg) 📄  
 > 
 > Project Video:  [Youtube](docs/201302063.jpeg) 📽️  
 
