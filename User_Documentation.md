@@ -333,7 +333,114 @@ If you encounter any issues or would like training for a tool acquired from the 
 
 <details>
 
-<!-- Keeping commented code block structure as original -->
+## 1. Prerequisites
+
+Before starting, ensure your machine has the following installed:
+
+- **Python 3.12**
+- **Node.js**
+
+Both are required to run the backend and frontend components correctly.
+
+---
+
+## 2. Cloning the Repositories
+
+Clone the two required repositories:
+
+```sh
+git clone https://github.com/new-ge/API_6SEM_BACK_END.git
+git clone https://github.com/new-ge/API_6SEM_FRONT_END.git
+```
+
+---
+
+## 3. Installing Dependencies
+
+### Back-End (Python / FastAPI)
+
+Navigate to the backend folder:
+
+```sh
+cd api_6sem_back_end
+```
+
+**Install FastAPI:**
+
+```sh
+pip install "fastapi[standard]"
+```
+
+Install the required backend dependencies:
+
+- cachetools
+- flair
+- pandas 
+- prophet
+- PyJWT
+- pymongo
+- pyodbc
+- sentence-transformers
+
+### Front-End (Vue.js)
+
+Navigate to the frontend folder:
+
+```sh
+cd api_6sem_front_end
+```
+
+Install dependencies:
+
+```sh
+npm install
+```
+
+This command will automatically install all required libraries, including:
+
+- axios
+- chart.js
+- jwt-decode
+- pinia
+- vue-toastification
+- naive-ui
+
+---
+
+## 4. Running the Application
+
+### Back-End
+
+Go back to the last folder:
+
+```sh
+cd ..
+```
+
+Start the FastAPI server:
+
+```sh
+uvicorn api_6sem_back_end.main:app --reload
+```
+
+### Front-End
+
+Start the Vue.js development server:
+
+```sh
+npm run dev
+```
+
+Once both servers are running, the system will be fully operational.
+
+### Environment Variables
+
+The application depends on several secret environment variables, including the database connection string and JWT secret key.  
+These values are confidential and are **not stored in the repository**.
+
+Environment files (`.env`) are provided **only to authorized contributors**.
+
+If you require access to the environment configuration, please contact the development team using your registered email. Unauthorized users will not receive the `.env` file.
 
 </details>
 
@@ -341,7 +448,212 @@ If you encounter any issues or would like training for a tool acquired from the 
 
 <details>
 
-<!-- Image reference kept as comment -->
+This project uses MongoDB as the primary database. 
+Below are the collections that belong to each database and their structures.
+
+
+### Database: bd6sem_luminia
+
+The main database responsible for storing all application-related data such as tickets, users, FAQs, history logs, and more.
+
+---
+
+## 1. FAQ
+
+### 1.1 Collection Example
+```json
+{
+  "_id": "ObjectId",
+  "Question": "How do I use the Maps app on an iPhone",
+  "Answer": "To use the Maps app on an iPhone, open the Maps app. You can search for locations by typing an address or name into the search bar. You can search for locations by typing an address or name into the search bar. You can also use your finger to pan around the map and pinch to zoom in or out."
+}
+```
+
+### 1.2 Fields and types
+
+<html>
+<body>
+
+Field | Type | Mandatory | Description
+:--: | :--: | :--: | :--:
+_id | ObjectId | yes | Identifier
+user_id | Integer | yes | User identifier
+timestamp | string | yes | timestamp of when the deletion occurred
+
+</body>
+</html>
+
+---
+
+## 2. TICKETS
+
+### 2.1 Collection Example
+
+```json
+{
+  "_id": "ObjectId",
+  "ticket_id": 1
+  "access_level": "N2",
+  "category": "Dados",
+  "created_at": "1970-01-01T00:00:00-03:00",
+  "description": "Meu aplicativo está lento",
+  "history": {
+    "from": null,
+    "to": "Aguardando resposta"
+  },
+  "priority": "Média",
+  "product": "Produto",
+  "sla": {
+    "name": "SLA VIP",
+    "target_minutes": "213"
+  },
+  "status": "Em andamento",
+  "sub_category": "Erro de sistema",
+  "tag": ["Solicitação", "RH"],
+  "title": "Aplicativo lento",
+  "sentiment": "NEGATIVE"
+}
+```
+
+### 2.2 Fields and types
+
+<html>
+<body>
+
+Field | Type | Mandatory | Description
+:--: | :--: | :--: | :--:
+_id | ObjectId | yes | Identifier
+ticket_id | Integer | yes | Ticket identifier
+access_level | string | yes | Analyst level responsible for the ticket
+category | string | yes | Ticket category
+created_at | string | yes | Ticket creation timestamp
+description | string | yes | Description of the ticket
+history.from | string | yes | Status the ticket came from
+history.to | string | yes | Status the ticket moved to
+priority | string | no | Ticket priority
+product | string | yes | Product related to the ticket
+sla.name | string | yes | Name of the SLA applied to the ticket
+sla.target_minutes | integer | yes | Target time in minutes defined by the SLA
+status | string | no | Current status of the ticket
+sub_category | string | yes | Ticket subcategory
+tag | array | yes | Tags associated with the ticket
+title | string | yes | Ticket title
+sentiment | string | yes | Sentiment associated with the ticket
+
+</body>
+</html>
+
+---
+
+## 3. HISTORY
+
+### 3.1 Collection Example
+
+```json
+{
+  "_id": "ObjectId",
+  "audit_id": 1,
+  "action": "UPDATE",
+  "modified_user": "João",
+  "modified_by": "Administrador",
+  "performed_at": "1970-01-01T00:00:00-03:00"
+}
+```
+
+### 3.2 Fields and types
+
+<html>
+<body>
+
+Field | Type | Mandatory | Description
+:--: | :--: | :--: | :--:
+_id | ObjectId | yes | Identifier
+audit_id | Integer | yes | Audit (history) identifier
+action | string | yes | Action performed by the user
+modified_user | string | yes | User who was modified in the system
+modified_by | string | yes | User who performed the modification
+performed_at | timestamp | yes | Timestamp of when the action occurred
+
+</body>
+</html>
+
+---
+
+## 4. USERS
+
+### 4.1 Collection Example
+
+```json
+{
+  "_id": "ObjectId",
+  "name": "João Silva",
+  "email": "joao@example.com",
+  "role": "admin",
+  "firstaccess": true,
+  "login": {
+    "username": "joao@example.com",
+    "password": "123456"
+  },
+  "department": "TI",
+  "created_at": "1970-01-01T00:00:00-03:00",
+  "modified_at": "1970-01-01T00:00:00-03:00"
+}
+```
+
+### 4.2 Fields and types
+
+<html>
+<body>
+
+Field | Type | Mandatory | Description
+:--: | :--: | :--: | :--:
+_id | ObjectId | yes | Identifier
+agent_id | Integer | yes | User identifier
+name | string | yes | User name
+email | string | yes | User email
+role | string | yes | admin, user…
+firstaccess | boolean | yes | Whether this is the user's first access to the application
+login.username | string | yes | Username
+login.password | string | yes | Password
+department | string | no | Department where the user works
+created_at | timestamp | yes | When the user was created
+modified_at | timestamp | yes | When the user was last modified
+
+</body>
+</html>
+
+---
+
+### Database: deleted-users
+
+This auxiliary database stores audit records for any deleted users. 
+Its purpose is to maintain historical integrity and comply with logging/auditing standards and the LGPD law.
+
+## 5. DELETED-USERS
+
+### 5.1 Collection Example
+
+```json
+{
+  "_id": "ObjectId",
+  "user_id": 1,
+  "timestamp": "1970-01-01T00:00:00-03:00"
+}
+```
+
+### 5.2 Fields and types
+
+<html>
+<body>
+
+Field | Type | Mandatory | Description
+:--: | :--: | :--: | :--:
+_id | ObjectId | yes | Identifier
+user_id | Integer | yes | User identifier
+timestamp | string | yes | timestamp of when the deletion occurred
+
+</body>
+</html>
 
 </details>
 
