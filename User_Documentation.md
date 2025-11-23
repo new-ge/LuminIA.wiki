@@ -480,7 +480,7 @@ Below are the collections that belong to each database and their structures.
 
 ### Database: bd6sem_luminia
 
-The main database responsible for storing all application-related data such as tickets, users, FAQs, history logs, and more.
+The main database responsible for storing all application-related data such as tickets, users, FAQs and history logs.
 
 ---
 
@@ -503,8 +503,8 @@ The main database responsible for storing all application-related data such as t
 Field | Type | Mandatory | Description
 :--: | :--: | :--: | :--:
 _id | ObjectId | yes | Identifier
-user_id | Integer | yes | User identifier
-timestamp | string | yes | timestamp of when the deletion occurred
+Question | String | yes | The question being asked
+Answer | String | yes | The answer to the question
 
 </body>
 </html>
@@ -550,21 +550,21 @@ Field | Type | Mandatory | Description
 :--: | :--: | :--: | :--:
 _id | ObjectId | yes | Identifier
 ticket_id | Integer | yes | Ticket identifier
-access_level | string | yes | Analyst level responsible for the ticket
-category | string | yes | Ticket category
-created_at | string | yes | Ticket creation timestamp
-description | string | yes | Description of the ticket
-history.from | string | yes | Status the ticket came from
-history.to | string | yes | Status the ticket moved to
-priority | string | no | Ticket priority
-product | string | yes | Product related to the ticket
-sla.name | string | yes | Name of the SLA applied to the ticket
-sla.target_minutes | integer | yes | Target time in minutes defined by the SLA
-status | string | no | Current status of the ticket
-sub_category | string | yes | Ticket subcategory
-tag | array | yes | Tags associated with the ticket
-title | string | yes | Ticket title
-sentiment | string | yes | Sentiment associated with the ticket
+access_level | String | yes | Analyst level responsible for the ticket
+category | String | yes | Ticket category
+created_at | Timestamp | yes | Ticket creation timestamp
+description | String | yes | Description of the ticket
+history.from | String | yes | Status the ticket came from
+history.to | String | yes | Status the ticket moved to
+priority | String | no | Ticket priority
+product | String | yes | Product related to the ticket
+sla.name | String | yes | Name of the SLA applied to the ticket
+sla.target_minutes | Integer | yes | Target time in minutes defined by the SLA
+status | String | no | Current status of the ticket
+sub_category | String | yes | Ticket subcategory
+tag | Array | yes | Tags associated with the ticket
+title | String | yes | Ticket title
+sentiment | String | yes | Sentiment associated with the ticket
 
 </body>
 </html>
@@ -595,10 +595,10 @@ Field | Type | Mandatory | Description
 :--: | :--: | :--: | :--:
 _id | ObjectId | yes | Identifier
 audit_id | Integer | yes | Audit (history) identifier
-action | string | yes | Action performed by the user
-modified_user | string | yes | User who was modified in the system
-modified_by | string | yes | User who performed the modification
-performed_at | timestamp | yes | Timestamp of when the action occurred
+action | String | yes | Action performed by the user
+modified_user | String | yes | User who was modified in the system
+modified_by | String | yes | User who performed the modification
+performed_at | Timestamp | yes | Timestamp of when the action occurred
 
 </body>
 </html>
@@ -635,15 +635,15 @@ Field | Type | Mandatory | Description
 :--: | :--: | :--: | :--:
 _id | ObjectId | yes | Identifier
 agent_id | Integer | yes | User identifier
-name | string | yes | User name
-email | string | yes | User email
-role | string | yes | admin, user…
-firstaccess | boolean | yes | Whether this is the user's first access to the application
-login.username | string | yes | Username
-login.password | string | yes | Password
-department | string | no | Department where the user works
-created_at | timestamp | yes | When the user was created
-modified_at | timestamp | yes | When the user was last modified
+name | String | yes | User name
+email | String | yes | User email
+role | String  | yes | Admin, Analyst…
+firstaccess | Boolean | yes | Whether this is the user's first access to the application
+login.username | String | yes | Username
+login.password | String | yes | Password
+department | String | no | Department where the user works
+created_at | Timestamp | yes | When the user was created
+modified_at | Timestamp | yes | When the user was last modified
 
 </body>
 </html>
@@ -678,7 +678,7 @@ Field | Type | Mandatory | Description
 :--: | :--: | :--: | :--:
 _id | ObjectId | yes | Identifier
 user_id | Integer | yes | User identifier
-timestamp | string | yes | timestamp of when the deletion occurred
+timestamp | String | yes | Timestamp of when the deletion occurred
 
 </body>
 </html>
