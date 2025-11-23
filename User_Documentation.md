@@ -51,8 +51,6 @@ The platform offers different access levels:
 The system is **fully responsive**, ensuring an optimized experience on:
 
 - **Desktops**
-- **Tablets**
-- **Smartphones**
 
 </details>
 
@@ -250,7 +248,6 @@ Analyzes the number of tickets over a given period.
 LuminIA is a **fully responsive** application. It can be accessed via:
 
 * Computers (web)
-* Smartphones (web)
 
 Charts automatically adapt to screen size for a smooth experience.
 
@@ -300,24 +297,24 @@ If you encounter any issues or would like training for a tool acquired from the 
 <hr>
 <h2>1. Front-end</h2>
 <ul>
-<li><strong>Framework:</strong> Vue.js with PrimeVue</li>
-<li><strong>Data visualization:</strong> Chart.js</li>
-<li><strong>Design:</strong> Prototypes created in Figma</li>
-<li><strong>Communication:</strong> Integration with the back-end</li>
+<li><strong>Framework:</strong> Vue.js </li>
+<li><strong>Data visualization:</strong> Chart.js </li>
+<li><strong>Design:</strong> Prototypes created in Figma </li>
+<li><strong>Communication:</strong> Integration with the back-end </li>
 </ul>
 
 <hr>
 <h2>2. Back-end</h2>
 <ul>
-<li><strong>Language:</strong> Python</li>
+<li><strong>Language:</strong> Python and FastAPI </li>
 <li><strong>Documentation:</strong> GitHub</li>
 </ul>
 
 <hr>
 <h2>3. Database</h2>
 <ul>
-<li><strong>Database:</strong> MongoDB</li>
-<li><strong>Usage:</strong> Storage of internal and processed data</li>
+<li><strong>Database:</strong> MongoDB </li>
+<li><strong>Usage:</strong> Storage of internal and processed data </li>
 </ul>
 
 <hr>
@@ -325,7 +322,35 @@ If you encounter any issues or would like training for a tool acquired from the 
 <p>The diagram below illustrates the system's main components:</p>
 <br>
 
-<i>Modeled with draw.io</i>
+```mermaid
+
+flowchart LR
+    A[SQL Server] -->|ETL| B[MongoDB]
+
+    B --> C[FastAPI Backend]
+
+    C --> C1[Auth Service<br>JWT]
+    C --> C2[Users Service<br>CRUD Users]
+    C --> C3[Logs Service<br>Audit Trail]
+    C --> C4[AI Service<br>Prophet · Flair · Sentence Transformers]
+    C --> C5[Tickets Service<br>ETL Data]
+
+    C --> D[Vue.js Front-End]
+
+    D -->|Login<br>Generate JWT| C1
+    D -->|Manage Users<br>Admin| C2
+    D -->|View Logs<br>Admin| C3
+    D -->|Dashboards/Indicators<br>Analyst/Manager| C4
+    D -->|View Tickets| C5
+
+    C1 --> R1[Analyst]
+    C1 --> R2[Manager]
+    C1 --> R3[Admin]
+
+    R3 -->|CRUD Users| C2
+    R3 -->|View Logs| C3
+
+```
 
 </details>
 
@@ -448,9 +473,10 @@ If you require access to the environment configuration, please contact the devel
 
 <details>
 
+## Database Structure
+
 This project uses MongoDB as the primary database. 
 Below are the collections that belong to each database and their structures.
-
 
 ### Database: bd6sem_luminia
 
@@ -628,6 +654,8 @@ modified_at | timestamp | yes | When the user was last modified
 
 This auxiliary database stores audit records for any deleted users. 
 Its purpose is to maintain historical integrity and comply with logging/auditing standards and the LGPD law.
+
+---
 
 ## 5. DELETED-USERS
 
