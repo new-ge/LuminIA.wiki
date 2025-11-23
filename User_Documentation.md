@@ -652,8 +652,7 @@ modified_at | Timestamp | yes | When the user was last modified
 
 ### Database: deleted-users
 
-This auxiliary database stores audit records for any deleted users. 
-Its purpose is to maintain historical integrity and comply with logging/auditing standards and the LGPD law.
+This auxiliary database stores audit records for deleted users. Its purpose is to preserve historical integrity and ensure compliance with logging and auditing standards, as well as with the LGPD law.
 
 ---
 
