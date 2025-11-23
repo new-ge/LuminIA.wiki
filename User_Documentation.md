@@ -663,7 +663,7 @@ This auxiliary database stores audit records for deleted users. Its purpose is t
 ```json
 {
   "_id": "ObjectId",
-  "user_id": 1,
+  "agent_id": 1,
   "timestamp": "1970-01-01T00:00:00-03:00"
 }
 ```
@@ -676,7 +676,7 @@ This auxiliary database stores audit records for deleted users. Its purpose is t
 Field | Type | Mandatory | Description
 :--: | :--: | :--: | :--:
 _id | ObjectId | yes | Identifier
-user_id | Integer | yes | User identifier
+agent_id | Integer | yes | User identifier
 timestamp | String | yes | Timestamp of when the deletion occurred
 
 </body>
