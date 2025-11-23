@@ -556,11 +556,11 @@ created_at | Timestamp | yes | Ticket creation timestamp
 description | String | yes | Description of the ticket
 history.from | String | yes | Status the ticket came from
 history.to | String | yes | Status the ticket moved to
-priority | String | no | Ticket priority
+priority | String | yes | Ticket priority
 product | String | yes | Product related to the ticket
 sla.name | String | yes | Name of the SLA applied to the ticket
 sla.target_minutes | Integer | yes | Target time in minutes defined by the SLA
-status | String | no | Current status of the ticket
+status | String | yes | Current status of the ticket
 sub_category | String | yes | Ticket subcategory
 tag | Array | yes | Tags associated with the ticket
 title | String | yes | Ticket title
