@@ -80,6 +80,7 @@ The system is **fully responsive**, ensuring an optimized experience on:
 2. Log in with your system credentials.
 3. The system will identify your access level and display the corresponding content.
 
+![Imagem do WhatsApp de 2025-11-10 à(s) 20 30 31_8230246a](https://github.com/user-attachments/assets/fa1014aa-b671-4bc6-a874-20451af6b63d)
 LuminIA Login Screen
 
 ---
@@ -92,7 +93,7 @@ After login, you will see the **main panel (Dashboard)** with the following comp
 * **Sidebar**: Tool name, filters, and FAQ (Analyst Level 1)
 * **Central Area**: Graphic visualizations of indicators (bar, line, and pie charts).
 
-![image](https://github.com/user-attachments/assets/a534be12-4a34-417f-8781-fbbed2a0ca54)
+![Imagem do WhatsApp de 2025-11-17 à(s) 22 26 03_4cb52b8c](https://github.com/user-attachments/assets/efa8c9cc-0cd3-40b3-9423-97a46160f3af)
 Indicator Visualization Screen for Manager Access - LuminIA.
 
 ---
@@ -264,9 +265,7 @@ Charts automatically adapt to screen size for a smooth experience.
 
 ### 7. Visual Demonstration of the Application
 
-[▶️ Watch the smartphone version demo video]()
-
-[▶️ Watch the web version demo video](https://youtube.com/playlist?list=PLHVGmwwpPVx5gGkzYJdrJ0NI2eazVkwds&si=b5kmEuozOqyvnnfa)
+[▶️ Watch the demos videos](https://youtube.com/playlist?list=PLHVGmwwpPVx5gGkzYJdrJ0NI2eazVkwds&si=b5kmEuozOqyvnnfa)
 
 ---
 
@@ -305,22 +304,19 @@ If you encounter any issues or would like training for a tool acquired from the 
 <li><strong>Data visualization:</strong> Chart.js</li>
 <li><strong>Design:</strong> Prototypes created in Figma</li>
 <li><strong>Communication:</strong> Integration with the back-end</li>
-<li><strong>Environment:</strong> Isolated Docker container</li>
 </ul>
 
 <hr>
 <h2>2. Back-end</h2>
 <ul>
-<li><strong>Language:</strong> Java 21</li>
-<li><strong>API:</strong> RESTful</li>
-<li><strong>External integration:</strong> Taiga API for data collection</li>
+<li><strong>Language:</strong> Python</li>
 <li><strong>Documentation:</strong> GitHub</li>
 </ul>
 
 <hr>
 <h2>3. Database</h2>
 <ul>
-<li><strong>SGBD:</strong> MongoDB</li>
+<li><strong>Database:</strong> MongoDB</li>
 <li><strong>Usage:</strong> Storage of internal and processed data</li>
 </ul>
 
