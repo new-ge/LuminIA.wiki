@@ -185,6 +185,7 @@ Rank | Epic | User Story | Story Points | Requirements | Status
 15 | Administration | As an administrator, I want to delete users, so that I can revoke application access. | 4 | R24, RNF05 | Done
 16 | Administration | As an administrator, I want to create users, so that I can grant access to the application. | 11 | R24, RNF05 | Done
 17 | Administration | As an administrator, I want to edit users, so that I can update application user information. | 11 | R24, RNF05 | Done | As an application user, I want to log in with secure credentials, so that I can only access features authorized for my profile. | 5 | RNF05 | Done
+18 | Login | As a system user, I want to log in with secure credentials so I can access only authorized features. | 5 | RNF05 | Done |
 21 | User Manual | As an application user, I want a user manual, so that I can see features and know how to use the application. | 5 | RNF06 | Done
 
 ## Goals Sprint 3
@@ -202,6 +203,7 @@ Sprint Forecast (non-committed items) | 5 points
 - Edit Users;
 - Logs;
 - User Manual;
+- Login;
 
 ## Completed Deliveries
 - Admin View;
@@ -210,6 +212,7 @@ Sprint Forecast (non-committed items) | 5 points
 - Edit Users;
 - Logs;
 - User Manual;
+- Login;
 
 ## Uncompleted Deliveries
 
