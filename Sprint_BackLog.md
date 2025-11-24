@@ -194,6 +194,36 @@ Metric | Points
 Team Capacity | 40 points
 Sprint Goal | 38 points
 Sprint Forecast (non-committed items) | 5 points
+
+## Planned Deliveries
+- Admin View;
+- Create Users;
+- Delete Users;
+- Edit Users;
+- Logs;
+- User Manual;
+
+## Completed Deliveries
+- Admin View;
+- Create Users;
+- Delete Users;
+- Edit Users;
+- Logs;
+- User Manual;
+
+## Uncompleted Deliveries
+
+- All planned deliveries were completed in this sprint.
+
+## Main Challenges of the Sprint
+
+- Some deliverables took longer than originally expected. <br>
+The delays were primarily due to the increased complexity discovered during implementation and the need to ensure accuracy, stability, and compliance across the affected modules.
+
+## Lessons Learned
+
+- Enhancing Scope Analysis and Collaboration. <br>
+We identified the importance of deeper scope analysis and clearer cross-team communication to better anticipate technical dependencies and reduce rework in future sprints.
  
 ## DoR - Definition of Ready
 
@@ -215,3 +245,6 @@ Acceptance Criteria Met | All test scenarios of the story were executed and appr
 Integration with other parts tested | The interfaces between Frontend and Backend were validated.
 Developer Testing | The code was tested by the developer who created it.
 Ready for Deployment | The item is tested, validated, and can be integrated into the final product.
+
+## Sprint 3 Video
+https://github.com/user-attachments/assets/d9297954-daba-4a1d-b25b-0c04d2c99609
