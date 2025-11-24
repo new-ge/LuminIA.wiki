@@ -622,7 +622,8 @@ performed_at | Timestamp | yes | Timestamp of when the action occurred
   },
   "department": "TI",
   "created_at": "1970-01-01T00:00:00-03:00",
-  "modified_at": "1970-01-01T00:00:00-03:00"
+  "modified_at": "1970-01-01T00:00:00-03:00",
+  "consent": false
 }
 ```
 
@@ -644,6 +645,7 @@ login.password | String | yes | Password
 department | String | no | Department where the user works
 created_at | Timestamp | yes | When the user was created
 modified_at | Timestamp | yes | When the user was last modified
+consent | Boolean | yes | Whether the user accepted the LGPD consent term |
 
 </body>
 </html>
