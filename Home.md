@@ -19,7 +19,6 @@
   <a href ="#technologies"> Technologies </a> | 
   <a href ="#burndown"> Burndown</a> | 
   <a href ="#team"> Team</a> |
-  <a href ="#more_information"> More Information </a> |
 </p>
 
 > Project Status: In development... 🚧  
