@@ -21,7 +21,7 @@
   <a href ="#team"> Team</a> |
 </p>
 
-> Project Status: In development... 🚧  
+> Project Status: Done ✔️ 
 > 
 > Project Video:  [Youtube](docs/201302063.jpeg) 📽️  
 
